@@ -1,0 +1,20 @@
+{
+  "feature_columns": [
+    "calories",
+    "proteins",
+    "fat",
+    "carbohydrate"
+  ],
+  "k_selected": 3,
+  "k_auto": 3,
+  "method": "Otomatis (Silhouette, ukuran cluster, DBI)",
+  "unit_basis": "Per 100 gram",
+  "csv_sha256": "90f2e01f567652cc4567fd29f25290064825d2e754cb8bc473d6974fe9024e5e",
+  "n_foods": 1342,
+  "transformation": "log1p -> StandardScaler -> KMeans(random_state=42, n_init=20)",
+  "auto_k_rule": "K=2..max; minimum cluster >= max(2, ceil(0.02*N)) bila ada; max silhouette; min DBI; min K",
+  "notes": [
+    "4 baris mengandung makronutrien >100 g per 100 g dan dihapus.",
+    "PERINGATAN: 6 nilai energi >900 kkal/100 g; periksa satuan/aslinya."
+  ]
+}

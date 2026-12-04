@@ -1,0 +1,19 @@
+{
+  "unit_basis": "Per 100 gram",
+  "initial_rows": 1346,
+  "clean_rows": 1342,
+  "removed_rows": 4,
+  "feature_columns": [
+    "calories",
+    "proteins",
+    "fat",
+    "carbohydrate"
+  ],
+  "transformation": "log1p",
+  "scaling": "StandardScaler",
+  "notes": [
+    "4 baris mengandung makronutrien >100 g per 100 g dan dihapus.",
+    "PERINGATAN: 6 nilai energi >900 kkal/100 g; periksa satuan/aslinya."
+  ],
+  "csv_sha256": "90f2e01f567652cc4567fd29f25290064825d2e754cb8bc473d6974fe9024e5e"
+}

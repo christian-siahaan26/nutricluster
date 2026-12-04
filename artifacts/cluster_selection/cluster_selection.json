@@ -1,0 +1,20 @@
+{
+  "k_selected": 3,
+  "max_k_tested": 10,
+  "n_foods": 1342,
+  "minimum_cluster_size": 27,
+  "minimum_cluster_pct": 2.0,
+  "minimum_size_rule_used": true,
+  "selection_method": "Otomatis (Silhouette, ukuran cluster, DBI)",
+  "tie_break_order": [
+    "silhouette descending",
+    "davies_bouldin ascending",
+    "k ascending"
+  ],
+  "selected_metrics": {
+    "silhouette": 0.3402524247673816,
+    "davies_bouldin": 1.0897155460725987,
+    "calinski_harabasz": 788.0646640136795,
+    "inertia": 2465.6814770068995
+  }
+}
